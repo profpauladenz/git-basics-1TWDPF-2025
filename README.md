@@ -3,6 +3,7 @@
 ## Para que serve este repositório
 
 Este é o primeiro repositório da turma 1TWDPF de 2025.
+Mais informações virão em breve.
 
 ## Como clonar este repositório
 
